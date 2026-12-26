@@ -1,0 +1,21 @@
+{
+  "model_name": "mobilenetv4_conv_small",
+  "best_checkpoint_epoch": 18,
+  "best_checkpoint_validation_auc": 0.9983857212475633,
+  "threshold_selection_method": "Validation Youden J",
+  "selected_threshold": 0.9935311675071716,
+  "test_images": 460,
+  "test_normal": 380,
+  "test_tb": 80,
+  "test_accuracy": 0.9869565217391304,
+  "test_precision": 0.9302325581395349,
+  "test_recall_sensitivity": 1.0,
+  "test_specificity": 0.9842105263157894,
+  "test_f1_score": 0.963855421686747,
+  "test_roc_auc": 0.9999013157894736,
+  "test_average_precision": 0.9995481927710841,
+  "true_negative": 374,
+  "false_positive": 6,
+  "false_negative": 0,
+  "true_positive": 80
+}

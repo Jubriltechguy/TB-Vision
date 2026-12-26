@@ -1,0 +1,5 @@
+{
+  "selection_subset": "validation",
+  "selection_method": "Youden J",
+  "selected_threshold": 0.993531
+}

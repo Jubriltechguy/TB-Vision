@@ -1,0 +1,19 @@
+{
+  "xray_test_unit": "image",
+  "xray_independent_test_units": 460,
+  "xray_accuracy": 0.9869565217391304,
+  "xray_sensitivity": 1.0,
+  "xray_specificity": 0.9842105263157894,
+  "xray_f1": 0.963855421686747,
+  "xray_roc_auc": 0.9999013157894736,
+  "ct_test_unit": "patient",
+  "ct_independent_test_units": 16,
+  "ct_accuracy": 0.9375,
+  "ct_sensitivity": 0.875,
+  "ct_specificity": 1.0,
+  "ct_f1": 0.9333333333333333,
+  "ct_roc_auc": 1.0,
+  "direct_modality_superiority_claim_supported": false,
+  "external_validation_required": true,
+  "ct_source_domain_confounding_limitation": true
+}

@@ -1,0 +1,6 @@
+{
+  "selection_subset": "validation patients",
+  "selection_method": "Youden J",
+  "aggregation": "mean of 64 slice probabilities",
+  "selected_threshold": 0.9537
+}

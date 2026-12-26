@@ -1,0 +1,10 @@
+Characteristic,X-ray,CT
+Evaluation unit,Image,Patient
+Independent test units,460,16
+Positive test units,80,8
+Negative test units,380,8
+Model input,Single 224×224 X-ray,64 × 224×224 axial slices per patient
+Final prediction,Single-image probability,Mean of 64 slice probabilities
+Threshold selected from,Validation images,Validation patients
+Primary test level,Image level,Patient level
+Source-domain issue,Lower,High: Normal and TB originate from different datasets

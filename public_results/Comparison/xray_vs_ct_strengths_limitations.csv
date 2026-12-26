@@ -1,0 +1,3 @@
+Modality,Strengths,Limitations
+X-ray,"Large independent image-level test set; strong sensitivity, specificity and ROC-AUC; lesion bounding boxes permit quantitative XAI localization analysis.",Marked class imbalance; XAI localization was weak despite excellent classification; image-level test units rather than patient-level longitudinal evidence.
+CT,Patient-level split and final patient-level evaluation; balanced classes; 64-slice aggregation captures volumetric information better than a single slice.,Only 16 independent test patients; Normal and TB originate from different datasets; residual source cues remain; weak slice labels; no lesion-level ground truth for CT XAI.

@@ -1,0 +1,3 @@
+Modality,Annotation Availability,Grad-CAM++ Key Finding,Score-CAM Key Finding,Interpretation
+X-ray,TB lesion bounding boxes,Pointing game=0.013; energy in boxes=0.069; IoU=0.029,Subset pointing game=0.200; energy in boxes=0.110; IoU=0.031,Excellent classification did not translate into strong lesion-box localization.
+CT,No lesion masks/boxes for selected test patients,"Mean CAM background energy: TB=0.663, Normal=0.479","Valid non-zero maps, but substantial energy may still extend outside patient anatomy.",CT XAI is qualitative; background attention and source-domain confounding remain important limitations.

@@ -1,0 +1,16 @@
+COPY THESE TWO FILES INTO THIS FOLDER
+
+1) X-RAY MODEL
+Source:
+C:\Users\user\Desktop\Halimat implementation\Models\Xray\xray_mobilenetv4_conv_small_best.pt
+
+Destination:
+TB_Vision_AI_Complete\models\xray_mobilenetv4_conv_small_best.pt
+
+
+2) CT MODEL
+Source:
+C:\Users\user\Desktop\Halimat implementation\Models\CT\ct_mobilenetv4_conv_small_best_finetuned.pt
+
+Destination:
+TB_Vision_AI_Complete\models\ct_mobilenetv4_conv_small_best_finetuned.pt
